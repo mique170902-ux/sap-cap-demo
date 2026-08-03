@@ -21,4 +21,4 @@ File or Folder | Purpose
 
 Learn more at <https://cap.cloud.sap>.
 
-hê lô
+thanks 4 watching!
