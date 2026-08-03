@@ -1,0 +1,2 @@
+Hello SAP CAP demo!
+This is a sample file for Git practice.
