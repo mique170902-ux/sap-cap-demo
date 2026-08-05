@@ -1,0 +1,74 @@
+### Get all Books
+GET http://localhost:4004/odata/v4/catalog/Books
+
+###
+
+### Get all Reviews
+GET http://localhost:4004/odata/v4/catalog/Reviews
+
+###
+
+### Get one Book
+GET http://localhost:4004/odata/v4/catalog/Books(3)
+
+###
+
+### Filter Reviews by rating
+GET http://localhost:4004/odata/v4/catalog/Reviews?$filter=rating%20ge%204
+
+###
+
+### Sort Books by title
+GET http://localhost:4004/odata/v4/catalog/Books?$orderby=title asc
+
+###
+
+### Select only title and author
+GET http://localhost:4004/odata/v4/catalog/Books?$select=title,author
+
+###
+
+### Expand Reviews
+GET http://localhost:4004/odata/v4/catalog/Books?$expand=reviews
+
+###
+
+### Create Book
+POST http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+    "ID": 11,
+    "title": "Fantastic Beasts",
+    "author": "J.K. Rowling"
+}
+
+###
+
+### Verify created Book
+GET http://localhost:4004/odata/v4/catalog/Books(11)
+
+###
+
+### Update Book
+PATCH http://localhost:4004/odata/v4/catalog/Books(11)
+Content-Type: application/json
+
+{
+    "title": "Fantastic Beasts and Where to Find Them"
+}
+
+###
+
+### Verify updated Book
+GET http://localhost:4004/odata/v4/catalog/Books(11)
+
+###
+
+### Delete Book
+DELETE http://localhost:4004/odata/v4/catalog/Books(11)
+
+###
+
+### Verify deleted Book
+GET http://localhost:4004/odata/v4/catalog/Books(11)
