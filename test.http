@@ -39,8 +39,8 @@ Content-Type: application/json
 
 {
     "ID": 11,
-    "title": "Fantastic Beasts",
-    "author": "J.K. Rowling"
+    "title": "Romeo",
+    "author": "William Shakespeare"
 }
 
 ###
@@ -55,7 +55,7 @@ PATCH http://localhost:4004/odata/v4/catalog/Books(11)
 Content-Type: application/json
 
 {
-    "title": "Fantastic Beasts and Where to Find Them"
+    "title": "Romeo and Juliet"
 }
 
 ###

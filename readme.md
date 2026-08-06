@@ -232,6 +232,20 @@ The project contains sample data for:
 - Harry Potter series
 - The Hobbit
 - The Lord of the Rings
-- Fantastic Beasts and Where to Find Them
+- Romeo and Juliet  
+
+Managed Aspect
+Both Books and Reviews use the managed aspect from @sap/cds/common.
+CAP automatically maintains:
+createdAt
+createdBy
+modifiedAt
+modifiedBy
+Relationship
+
+The project demonstrates both Composition and Association.
+
+Books → Reviews uses Composition, so deleting a Book also deletes its Reviews.
+Reviews → Books uses Association, allowing each Review to reference its parent Book.
 
 Thanks 4 watching!
