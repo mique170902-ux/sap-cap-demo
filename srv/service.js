@@ -1,6 +1,6 @@
-const cds = require('@sap/cds');
+import cds from '@sap/cds';
 
-module.exports = cds.service.impl(async function () {
+export default cds.service.impl(async function () {
 
     const { Books, Reviews } = this.entities;
 
@@ -10,8 +10,9 @@ module.exports = cds.service.impl(async function () {
             req.error(400, 'Author is required.');
         }
 
-        const existing = await SELECT.one.from(Books)
-            .where({ title: req.data.title });
+        const existing = await SELECT.one.from(Books).where({
+            title: req.data.title
+        });
 
         if (existing) {
             req.error(400, 'Book title already exists.');
@@ -25,15 +26,12 @@ module.exports = cds.service.impl(async function () {
             req.error(400, 'Rating must be between 1 and 5.');
         }
 
-        const book = await SELECT.one.from(Books)
-            .where({ ID: req.data.book_ID });
+        const book = await SELECT.one.from(Books).where({
+            ID: req.data.book_ID
+        });
 
         if (!book) {
             req.error(400, 'Book does not exist.');
-        }
-
-        if (!req.data.comment || req.data.comment.length < 10) {
-            req.error(400, 'Comment must contain at least 10 characters.');
         }
 
     });

@@ -14,12 +14,12 @@ GET http://localhost:4004/odata/v4/catalog/Books(3)
 ###
 
 ### Filter Reviews by rating
-GET http://localhost:4004/odata/v4/catalog/Reviews?$filter=rating%20ge%204
+GET http://localhost:4004/odata/v4/catalog/Reviews?$filter=rating%20ge%208
 
 ###
 
 ### Sort Books by title
-GET http://localhost:4004/odata/v4/catalog/Books?$orderby=title asc
+GET http://localhost:4004/odata/v4/catalog/Books?$orderby=title%20asc
 
 ###
 
